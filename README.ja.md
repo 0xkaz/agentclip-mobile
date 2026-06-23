@@ -20,14 +20,18 @@
 - 🙈 **暗号化クリップ**: マスク表示し、トグルで復号表示。
 - 📡 **オフライン表示**: 接続が切れるとバナーを表示（キャッシュの読み取り専用）。
 
+## スクリーンショット
+
+<img src="assets/screenshots/home.png" alt="AgentClip — ホーム画面" width="280" />
+
 ## ダウンロード / インストール
 
 アプリは AgentClip バックエンドに接続します。既定はホスト済みインスタンスを指します。
 自前のバックエンドを使う場合は `EXPO_PUBLIC_API_BASE_URL`、またはアプリ内の
 **設定 → ベース URL を上書き** で変更してください。
 
-- **Android** — [Releases](../../releases) ページから最新の `app-release.apk` を
-  ダウンロードし、ブラウザ/ファイルマネージャに「提供元不明アプリのインストール」を
+- **Android** — [最新リリース](https://github.com/0xkaz/agentclip-mobile/releases/latest) から `AgentClip-<version>.apk`
+  をダウンロードし、ブラウザ/ファイルマネージャに「提供元不明アプリのインストール」を
   許可してから APK を開きます。リリースビルドは単体動作（開発サーバー不要）。
 - **iOS** — Apple はファイルからのインストール（TestFlight / App Store 以外）を許可
   しないため、iOS バイナリは配布していません。Xcode で自前ビルドしてください

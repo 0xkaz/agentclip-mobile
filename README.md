@@ -21,16 +21,21 @@ later.
 - 🙈 **Encrypted clips** are shown masked with a reveal toggle.
 - 📡 **Offline awareness** — a banner appears when connectivity is lost (read-only cached data).
 
+## Screenshots
+
+<img src="assets/screenshots/home.png" alt="AgentClip — home screen" width="280" />
+
 ## Download & install
 
 The app talks to an AgentClip backend. The default points at a hosted instance;
 bring your own by setting `EXPO_PUBLIC_API_BASE_URL` or using the in-app
 **Settings → Override base URL**.
 
-- **Android** — download the latest `app-release.apk` from the
-  [Releases](../../releases) page, allow "Install unknown apps" for your browser
-  or file manager, then open the APK. The release build is self-contained (no dev
-  server needed).
+- **Android** — download `AgentClip-<version>.apk` from the
+  [latest release](https://github.com/0xkaz/agentclip-mobile/releases/latest),
+  allow "Install unknown apps" for your
+  browser or file manager, then open the APK. The release build is self-contained
+  (no dev server needed).
 - **iOS** — Apple does not allow installing apps from a file outside TestFlight /
   the App Store, so no iOS binary is distributed here. Build it yourself with
   Xcode (`npx expo run:ios`).
